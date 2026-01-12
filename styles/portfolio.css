@@ -1,3 +1,22 @@
+*
+{
+    padding: 0;
+    margin: 0;
+}
+
+@font-face
+{
+    font-family: myfont;
+    src: url(/fonts/Sansita/Sansita-Regular.ttf);
+}
+
+:root
+{
+    --bg-colour: #023020;
+    --beige: #FDFDDF;
+    --yellow: #C6A616;
+}
+
 body
 {
     background-color: rgb(64, 75, 72);
@@ -5,4 +24,5 @@ body
 
 h1{
     color: brown;
+    font-family: myfont;
 }
