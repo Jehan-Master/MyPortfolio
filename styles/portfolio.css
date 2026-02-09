@@ -19,7 +19,12 @@
 
 body
 {
-    background-color: rgb(64, 75, 72);
+    background-color: var(--green);
+    grid-template-columns: repeat(8,1fr);
+    display: grid;
+    font-family: myFont;
+    overflow-x: hidden;
+}
 }
 
 h1{
