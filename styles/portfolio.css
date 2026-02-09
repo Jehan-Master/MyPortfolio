@@ -7,7 +7,7 @@
 @font-face
 {
     font-family: myfont;
-    src: url(/fonts/Sansita/Sansita-Regular.ttf);
+    src: url(../fonts/Sansita/Sansita-Regular.ttf);
 }
 
 :root
