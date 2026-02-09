@@ -25,9 +25,24 @@ body
     font-family: myFont;
     overflow-x: hidden;
 }
+.bottom-nav {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  
+  display: flex;
+  gap: 20px;
+
+  background: khaki;
+  padding: 10px 20px;
+
+  z-index: 9999;         /* stays on top */
 }
 
-h1{
-    color: brown;
-    font-family: myfont;
+.bottom-nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+}
 }
